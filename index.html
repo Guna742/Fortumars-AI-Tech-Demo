@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FortuMars AI Technologies & Business Solutions</title>
+  <meta name="description"
+    content="FortuMars delivers cutting-edge AI solutions, custom software, ERP, CRM, branding, digital marketing, and global business investment advisory. Shaping Digital Transformation, Building Human Potential.">
+  <meta name="keywords"
+    content="AI, software development, ERP, CRM, digital marketing, branding, IT training, recruitment, FortuMars">
+  <link rel="icon" href="assets/logo.svg.png" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo" aria-label="FortuMars Home">
+        <img src="assets/logo.svg.png" alt="" class="header__logo-icon">
+        <span class="header__logo-text">FortuMars</span>
+      </a>
+
+      <nav class="header__nav" role="navigation" aria-label="Main Navigation">
+        <a href="index.html" class="header__nav-link header__nav-link--active">Home</a>
+        <a href="about.html" class="header__nav-link">About</a>
+
+        <div class="mega-menu-trigger">
+          <a href="#" class="header__nav-link" aria-haspopup="true" aria-expanded="false">Services <svg width="12"
+              height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              style="vertical-align:middle;margin-left:4px">
+              <path d="M6 9l6 6 6-6" />
+            </svg></a>
+          <div class="mega-menu" role="menu">
+            <div class="mega-menu__grid">
+              <a href="services/ai-research.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a4 4 0 014 4c0 1.95-1.4 3.58-3.25 3.93L12 22l-.75-12.07A4.002 4.002 0 0112 2z" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">AI Research & Development</div>
+                  <div class="mega-menu__item-desc">Custom AI models & ML solutions</div>
+                </div>
+              </a>
+              <a href="services/custom-software.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <path d="M8 21h8M12 17v4" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">Custom Software Dev</div>
+                  <div class="mega-menu__item-desc">Scalable, secure solutions</div>
+                </div>
+              </a>
+              <a href="services/erp.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">ERP Development</div>
+                  <div class="mega-menu__item-desc">Unified enterprise systems</div>
+                </div>
+              </a>
+              <a href="services/crm.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">CRM Development</div>
+                  <div class="mega-menu__item-desc">Customer-centric platforms</div>
+                </div>
+              </a>
+              <a href="services/mobile-apps.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="5" y="2" width="14" height="20" rx="2" />
+                  <path d="M12 18h.01" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">Mobile App Dev</div>
+                  <div class="mega-menu__item-desc">Android & iOS apps</div>
+                </div>
+              </a>
+              <a href="services/branding.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                  <path d="M2 2l7.586 7.586" />
+                  <circle cx="11" cy="11" r="2" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">Branding & Identity</div>
+                  <div class="mega-menu__item-desc">Memorable brand design</div>
+                </div>
+              </a>
+              <a href="services/web-design.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">Web Design & Dev</div>
+                  <div class="mega-menu__item-desc">Modern responsive sites</div>
+                </div>
+              </a>
+              <a href="services/digital-marketing.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">Digital Marketing</div>
+                  <div class="mega-menu__item-desc">SEO, PPC & social media</div>
+                </div>
+              </a>
+              <a href="services/it-recruitment.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="M21 21l-4.35-4.35" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">IT HR Recruitment</div>
+                  <div class="mega-menu__item-desc">Top-tier IT talent</div>
+                </div>
+              </a>
+              <a href="services/it-training.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2zM22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">IT Course Training</div>
+                  <div class="mega-menu__item-desc">Industry-aligned learning</div>
+                </div>
+              </a>
+              <a href="services/placement-training.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">Placement Training</div>
+                  <div class="mega-menu__item-desc">Career readiness programs</div>
+                </div>
+              </a>
+              <a href="services/global-investment.html" class="mega-menu__item" role="menuitem">
+                <svg class="mega-menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+                </svg>
+                <div>
+                  <div class="mega-menu__item-title">Global Investment</div>
+                  <div class="mega-menu__item-desc">Business advisory & setup</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="how-we-work.html" class="header__nav-link">How We Work</a>
+        <a href="why-choose-us.html" class="header__nav-link">Why Us</a>
+        <a href="insights.html" class="header__nav-link">Insights</a>
+        <a href="careers.html" class="header__nav-link">Careers</a>
+        <a href="contact.html" class="header__nav-link">Contact</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:8px;">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z" />
+          </svg>
+        </button>
+        <a href="login.html" class="btn btn--outline header__cta-desktop">Employee Login</a>
+        <button class="header__mobile-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12h18M3 6h18M3 18h18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile Navigation">
+    <a href="index.html" class="mobile-menu__link">Home</a>
+    <a href="about.html" class="mobile-menu__link">About</a>
+    <a href="#" class="mobile-menu__link mobile-menu__toggle">Services ▾</a>
+    <div class="mobile-menu__sub">
+      <a href="services/ai-research.html" class="mobile-menu__link">AI Research & Development</a>
+      <a href="services/custom-software.html" class="mobile-menu__link">Custom Software Development</a>
+      <a href="services/erp.html" class="mobile-menu__link">ERP Development</a>
+      <a href="services/crm.html" class="mobile-menu__link">CRM Development</a>
+      <a href="services/mobile-apps.html" class="mobile-menu__link">Mobile App Development</a>
+      <a href="services/branding.html" class="mobile-menu__link">Branding & Identity</a>
+      <a href="services/web-design.html" class="mobile-menu__link">Web Design & Development</a>
+      <a href="services/digital-marketing.html" class="mobile-menu__link">Digital Marketing</a>
+      <a href="services/it-recruitment.html" class="mobile-menu__link">IT HR Recruitment</a>
+      <a href="services/it-training.html" class="mobile-menu__link">IT Course Training</a>
+      <a href="services/placement-training.html" class="mobile-menu__link">Placement & Career Training</a>
+      <a href="services/global-investment.html" class="mobile-menu__link">Global Investment Solutions</a>
+    </div>
+    <a href="how-we-work.html" class="mobile-menu__link">How We Work</a>
+    <a href="why-choose-us.html" class="mobile-menu__link">Why Choose Us</a>
+    <a href="insights.html" class="mobile-menu__link">Insights</a>
+    <a href="careers.html" class="mobile-menu__link">Careers</a>
+    <a href="contact.html" class="mobile-menu__link">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__bg bg-cinematic bg-cinematic--home"></div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__label reveal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+          </svg>
+          AI Technologies & Business Solutions
+        </div>
+        <h1 class="hero__title reveal reveal--delay-1">
+          Shaping Digital Transformation,<br><em>Building Human Potential</em>
+        </h1>
+        <p class="hero__subtitle reveal reveal--delay-2">
+          From AI research to business software, branding to global investment — we don't just solve problems, we spark
+          progress. One partner, endless possibilities.
+        </p>
+        <div class="hero__actions reveal reveal--delay-3">
+          <a href="contact.html" class="btn btn--primary btn--large">Start Your Project</a>
+          <a href="about.html" class="btn btn--outline btn--large">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES GRID ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__header reveal">
+        <div class="section__label">Our Services</div>
+        <h2 class="section__title">Comprehensive Solutions, One Partner</h2>
+        <p class="section__subtitle">We deliver end-to-end technology, branding, and business solutions tailored to your
+          unique challenges.</p>
+      </div>
+      <div class="card-grid card-grid--3">
+
+        <a href="services/ai-research.html" class="card card--image hover-lift-3d reveal">
+          <img src="https://picsum.photos/id/1024/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">🧠</div>
+          <h3 class="card__title">AI Research & Development</h3>
+          <p class="card__desc">Pioneering custom AI models, ML solutions, and cognitive systems that give businesses a
+            competitive edge.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/custom-software.html" class="card card--image hover-lift-3d reveal reveal--delay-1">
+          <img src="https://picsum.photos/id/180/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">💻</div>
+          <h3 class="card__title">Custom Software Development</h3>
+          <p class="card__desc">End-to-end software solutions tailored to meet unique business needs — scalable, secure,
+            and performance-driven.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/erp.html" class="card card--image hover-lift-3d reveal reveal--delay-2">
+          <img src="https://picsum.photos/id/1048/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">🏢</div>
+          <h3 class="card__title">ERP Development</h3>
+          <p class="card__desc">Integrated ERP systems that simplify operations, improve productivity, and unify data
+            across enterprises.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/crm.html" class="card card--image hover-lift-3d reveal">
+          <img src="https://picsum.photos/id/3/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">🤝</div>
+          <h3 class="card__title">CRM Development</h3>
+          <p class="card__desc">Build dynamic CRM platforms to streamline sales, automate marketing, and enhance
+            customer engagement.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/mobile-apps.html" class="card card--image hover-lift-3d reveal reveal--delay-1">
+          <img src="https://picsum.photos/id/119/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">📱</div>
+          <h3 class="card__title">Android & iOS App Development</h3>
+          <p class="card__desc">Intuitive, high-performance mobile applications that engage users and drive digital
+            transformation.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/branding.html" class="card card--image hover-lift-3d reveal reveal--delay-2">
+          <img src="https://picsum.photos/id/250/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">🎨</div>
+          <h3 class="card__title">Branding & Identity</h3>
+          <p class="card__desc">Craft memorable brand identities and visual strategies that resonate across cultures and
+            industries.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/web-design.html" class="card card--image hover-lift-3d reveal">
+          <img src="https://picsum.photos/id/0/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">🌐</div>
+          <h3 class="card__title">Web Design & Development</h3>
+          <p class="card__desc">Modern, responsive websites designed to impress, engage, and perform — aligned with
+            global UI/UX trends.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/digital-marketing.html" class="card card--image hover-lift-3d reveal reveal--delay-1">
+          <img src="https://picsum.photos/id/20/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">📈</div>
+          <h3 class="card__title">Digital Marketing</h3>
+          <p class="card__desc">Full-spectrum digital campaigns powered by data-driven strategies — SEO, social media,
+            PPC, and more.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/it-recruitment.html" class="card card--image hover-lift-3d reveal reveal--delay-2">
+          <img src="https://picsum.photos/id/1011/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">🔍</div>
+          <h3 class="card__title">Domestic IT HR Recruitment</h3>
+          <p class="card__desc">Delivering top-tier IT professionals to Indian companies through reliable, agile
+            recruitment solutions.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/it-training.html" class="card card--image hover-lift-3d reveal">
+          <img src="https://picsum.photos/id/1073/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">📚</div>
+          <h3 class="card__title">Professional IT Course Training</h3>
+          <p class="card__desc">Industry-aligned IT courses taught by experts to empower future-ready professionals.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/placement-training.html" class="card card--image hover-lift-3d reveal reveal--delay-1">
+          <img src="https://picsum.photos/id/201/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">🎓</div>
+          <h3 class="card__title">Placement & Career Trainings</h3>
+          <p class="card__desc">Structured programs focused on grooming students and job seekers for real-world
+            corporate challenges.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+        <a href="services/global-investment.html" class="card card--image hover-lift-3d reveal reveal--delay-2">
+          <img src="https://picsum.photos/id/1033/400/300" alt="" class="card__bg-img">
+          <div class="card__icon">🌍</div>
+          <h3 class="card__title">Global Business Investment</h3>
+          <p class="card__desc">Advisory and support for international investors seeking innovation-driven opportunities
+            in India and beyond.</p>
+          <span class="card__link">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY FORTUMARS ===== -->
+  <section class="section section--alt" id="why-us">
+    <div class="container">
+      <div class="section__header reveal">
+        <div class="section__label">Why FortuMars?</div>
+        <h2 class="section__title">The Decisive Factor Behind Your Success</h2>
+      </div>
+      <div class="value-grid">
+        <div class="value-card reveal">
+          <div class="value-card__quote">"One Partner. Endless Possibilities."</div>
+          <h3 class="value-card__heading">Multi-Domain Expertise Under One Roof</h3>
+          <p class="value-card__text">From AI to design, development to recruitment, we offer a comprehensive suite of
+            services — eliminating the need to juggle multiple vendors.</p>
+        </div>
+        <div class="value-card reveal reveal--delay-1">
+          <div class="value-card__quote">"Think Global. Act Local."</div>
+          <h3 class="value-card__heading">Global Quality, Local Understanding</h3>
+          <p class="value-card__text">We combine international standards with regional insights to create strategies
+            that connect, scale, and succeed globally.</p>
+        </div>
+        <div class="value-card reveal reveal--delay-2">
+          <div class="value-card__quote">"Your Vision, Our Mission."</div>
+          <h3 class="value-card__heading">Client-Centric With Real Accountability</h3>
+          <p class="value-card__text">We build long-term partnerships with clear communication, commitment, and results
+            that speak louder than promises.</p>
+        </div>
+        <div class="value-card reveal reveal--delay-3">
+          <div class="value-card__quote">"Experience Meets Bold Thinking."</div>
+          <h3 class="value-card__heading">Expert-Led, Innovation-Driven</h3>
+          <p class="value-card__text">Led by seasoned professionals and forward-thinkers, we craft solutions that are
+            practical, innovative, and tailored for growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHO WE ARE ===== -->
+  <section class="section" id="who-we-are">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-xl);align-items:center;">
+        <div class="reveal">
+          <div class="section__label">Who We Are</div>
+          <h2 class="section__title">We Are the Decisive Factor Behind Your Success</h2>
+          <p class="section__subtitle" style="margin-bottom:var(--space-md);">With a team of seasoned engineers,
+            technology strategists, and domain experts, we bring together decades of cross-industry experience.</p>
+          <p style="color:var(--text-secondary);line-height:var(--lh-loose);margin-bottom:var(--space-lg);">We believe
+            in building partnerships, not just products. Our collaborative approach, commitment to excellence, and
+            obsession with results make us the go-to innovation partner for forward-thinking clients across the globe.
+          </p>
+          <a href="about.html" class="btn btn--outline">Learn More About Us</a>
+        </div>
+        <div class="reveal reveal--delay-2">
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__number" data-count="5" data-suffix="+">0+</div>
+              <div class="stat__label">Countries</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" data-count="12" data-suffix="+">0+</div>
+              <div class="stat__label">Services</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" data-count="200" data-suffix="+">0+</div>
+              <div class="stat__label">Clients</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" data-count="50" data-suffix="+">0+</div>
+              <div class="stat__label">Team Members</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLIENT LOGOS ===== -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__header reveal">
+        <div class="section__label">Trusted By</div>
+        <h2 class="section__title">Our Valued Clients</h2>
+      </div>
+      <div class="marquee-wrapper reveal">
+        <div class="marquee-track">
+          <!-- First set -->
+          <span class="logo-strip__item font-style-1">TechCorp</span>
+          <span class="logo-strip__item font-style-2">InnoVate</span>
+          <span class="logo-strip__item font-style-3">GlobalEdge</span>
+          <span class="logo-strip__item font-style-4">NexGen</span>
+          <span class="logo-strip__item font-style-5">SmartBiz</span>
+          <span class="logo-strip__item font-style-6">FutureLabs</span>
+          <span class="logo-strip__item font-style-7">DataPrime</span>
+          <span class="logo-strip__item font-style-8">CloudSync</span>
+          <!-- Duplicate set for seamless loop -->
+          <span class="logo-strip__item font-style-1">TechCorp</span>
+          <span class="logo-strip__item font-style-2">InnoVate</span>
+          <span class="logo-strip__item font-style-3">GlobalEdge</span>
+          <span class="logo-strip__item font-style-4">NexGen</span>
+          <span class="logo-strip__item font-style-5">SmartBiz</span>
+          <span class="logo-strip__item font-style-6">FutureLabs</span>
+          <span class="logo-strip__item font-style-7">DataPrime</span>
+          <span class="logo-strip__item font-style-8">CloudSync</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-strip bg-cinematic">
+    <div class="container reveal">
+      <h2 class="cta-strip__title">Ready to Transform Your Business?</h2>
+      <p class="cta-strip__text">Let's discuss how FortuMars can help you achieve your digital goals with tailored
+        technology and business solutions.</p>
+      <a href="contact.html" class="btn btn--primary btn--large">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">
+            <img src="assets/logo.svg.png" alt="" width="28" height="28">
+            FortuMars
+          </div>
+          <p class="footer__brand-desc">AI Technologies & Business Solutions. "We are the decisive factor behind your
+            success." Operating across India, UK, UAE, Africa, and Sri Lanka.</p>
+        </div>
+        <div>
+          <div class="footer__heading">Company</div>
+          <a href="index.html" class="footer__link">Home</a>
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="how-we-work.html" class="footer__link">How We Work</a>
+          <a href="why-choose-us.html" class="footer__link">Why Choose Us</a>
+          <a href="insights.html" class="footer__link">Insights</a>
+          <a href="careers.html" class="footer__link">Careers</a>
+          <a href="contact.html" class="footer__link">Contact</a>
+          <a href="login.html" class="footer__link" style="opacity:0.7; font-size:0.9em; margin-top:8px;">Employee
+            Login</a>
+        </div>
+        <div>
+          <div class="footer__heading">Services</div>
+          <a href="services/ai-research.html" class="footer__link">AI Research & Development</a>
+          <a href="services/custom-software.html" class="footer__link">Custom Software</a>
+          <a href="services/erp.html" class="footer__link">ERP Development</a>
+          <a href="services/crm.html" class="footer__link">CRM Development</a>
+          <a href="services/mobile-apps.html" class="footer__link">Mobile Apps</a>
+          <a href="services/branding.html" class="footer__link">Branding & Identity</a>
+          <a href="services/web-design.html" class="footer__link">Web Design</a>
+          <a href="services/digital-marketing.html" class="footer__link">Digital Marketing</a>
+        </div>
+        <div>
+          <div class="footer__heading">Training & Solutions</div>
+          <a href="services/it-recruitment.html" class="footer__link">IT HR Recruitment</a>
+          <a href="services/it-training.html" class="footer__link">IT Course Training</a>
+          <a href="services/placement-training.html" class="footer__link">Placement Training</a>
+          <a href="services/global-investment.html" class="footer__link">Global Investment</a>
+          <div class="footer__heading" style="margin-top:var(--space-md);">Contact</div>
+          <a href="mailto:info@fortumars.com" class="footer__link">info@fortumars.com</a>
+          <a href="tel:+917806966379" class="footer__link">+91 780 696 6379</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025–2026 FortuMars AI Technologies & Business Solutions. All Rights Reserved.</span>
+        <span>India | UK | UAE | Africa | Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chatbot Widget -->
+  <button class="chatbot-toggler" id="chatbotToggler" aria-label="Open Chat">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+  </button>
+
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div style="font-weight:600;">FortuMars AI Assistant</div>
+      <button style="background:none;border:none;color:white;cursor:pointer;" id="chatbotClose">✕</button>
+    </div>
+    <div class="chatbot-body" id="chatbotBody">
+      <div class="chat-message chat-message--bot">
+        Hello! 👋 How can I assist you with FortuMars services today?
+      </div>
+    </div>
+    <form class="chatbot-footer" id="chatbotForm">
+      <input type="text" class="chatbot-input" placeholder="Type a message..." required>
+      <button type="submit" class="chatbot-send">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </form>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

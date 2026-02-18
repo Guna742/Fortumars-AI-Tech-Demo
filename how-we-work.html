@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How We Work - FortuMars AI Technologies</title>
+    <meta name="description"
+        content="Discover FortuMars' proven methodology — from discovery to deployment. See how we deliver world-class technology solutions through a transparent, client-centric process.">
+    <link rel="icon" href="assets/logo.svg.png" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ===== How We Work — Page-Specific Styles ===== */
+
+        /* Timeline Process */
+        .process-timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            left: 40px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--accent), var(--accent-alt));
+            border-radius: 3px;
+        }
+
+        .process-step {
+            display: flex;
+            gap: var(--space-lg);
+            margin-bottom: var(--space-xl);
+            position: relative;
+        }
+
+        .process-step:last-child {
+            margin-bottom: 0;
+        }
+
+        .process-step__number {
+            width: 80px;
+            height: 80px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent);
+            color: #fff;
+            font-size: 1.5rem;
+            font-weight: 800;
+            border-radius: 50%;
+            box-shadow: 0 4px 16px rgba(26, 115, 232, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+
+        .process-step__content {
+            flex: 1;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: var(--space-lg);
+            transition: all var(--duration-normal) var(--ease-standard);
+        }
+
+        .process-step__content:hover {
+            border-color: var(--accent);
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-2px);
+        }
+
+        .process-step__title {
+            font-size: var(--fs-h3);
+            font-weight: 700;
+            margin-bottom: var(--space-xs);
+        }
+
+        .process-step__subtitle {
+            font-size: var(--fs-small);
+            font-weight: 600;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: var(--space-sm);
+        }
+
+        .process-step__desc {
+            font-size: var(--fs-body);
+            color: var(--text-secondary);
+            line-height: var(--lh-loose);
+            margin-bottom: var(--space-md);
+        }
+
+        .process-step__deliverables {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .process-step__tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 12px;
+            background: var(--accent-light);
+            color: var(--accent);
+            font-size: var(--fs-xs);
+            font-weight: 600;
+            border-radius: var(--radius-full);
+        }
+
+        /* Principles Cards */
+        .principle-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-md);
+        }
+
+        .principle-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: var(--space-lg);
+            text-align: center;
+            transition: all var(--duration-normal) var(--ease-standard);
+        }
+
+        .principle-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .principle-card__icon {
+            width: 72px;
+            height: 72px;
+            margin: 0 auto var(--space-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--accent-light), rgba(232, 113, 10, 0.08));
+            border-radius: var(--radius-xl);
+            font-size: 2rem;
+        }
+
+        .principle-card__title {
+            font-size: var(--fs-body-lg);
+            font-weight: 700;
+            margin-bottom: var(--space-xs);
+        }
+
+        .principle-card__desc {
+            font-size: var(--fs-body);
+            color: var(--text-secondary);
+            line-height: var(--lh-body);
+        }
+
+        /* Engagement Models */
+        .engagement-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-md);
+        }
+
+        .engagement-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: var(--space-xl);
+            transition: all var(--duration-normal) var(--ease-standard);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .engagement-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), var(--accent-alt));
+        }
+
+        .engagement-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .engagement-card__icon {
+            font-size: 2rem;
+            margin-bottom: var(--space-md);
+        }
+
+        .engagement-card__title {
+            font-size: var(--fs-h3);
+            font-weight: 700;
+            margin-bottom: var(--space-sm);
+        }
+
+        .engagement-card__desc {
+            font-size: var(--fs-body);
+            color: var(--text-secondary);
+            line-height: var(--lh-body);
+            margin-bottom: var(--space-md);
+        }
+
+        .engagement-card__features {
+            list-style: none;
+            padding: 0;
+        }
+
+        .engagement-card__features li {
+            font-size: var(--fs-small);
+            color: var(--text-secondary);
+            padding: 6px 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .engagement-card__features li:last-child {
+            border-bottom: none;
+        }
+
+        .engagement-card__features li::before {
+            content: '✓';
+            color: var(--accent);
+            font-weight: 700;
+            font-size: var(--fs-xs);
+        }
+
+        /* Tech Stack Pills */
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-sm);
+            justify-content: center;
+        }
+
+        .tech-pill {
+            padding: 10px 20px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-full);
+            font-size: var(--fs-small);
+            font-weight: 600;
+            color: var(--text-primary);
+            transition: all var(--duration-fast) var(--ease-standard);
+        }
+
+        .tech-pill:hover {
+            border-color: var(--accent);
+            background: var(--accent-light);
+            color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+
+            .principle-grid,
+            .engagement-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .process-timeline::before {
+                left: 20px;
+            }
+
+            .process-step__number {
+                width: 40px;
+                height: 40px;
+                font-size: 0.875rem;
+            }
+
+            .process-step {
+                gap: var(--space-sm);
+            }
+
+            .principle-grid,
+            .engagement-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header" role="banner">
+        <div class="header__inner"><a href="index.html" class="header__logo"><img src="assets/logo.svg.png" alt=""
+                    class="header__logo-icon"><span class="header__logo-text">FortuMars</span></a>
+            <nav class="header__nav" role="navigation"><a href="index.html" class="header__nav-link">Home</a><a
+                    href="about.html" class="header__nav-link">About</a>
+                <div class="mega-menu-trigger"><a href="#" class="header__nav-link">Services ▾</a>
+                    <div class="mega-menu" role="menu">
+                        <div class="mega-menu__grid"><a href="services/ai-research.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">AI Research</div>
+                                </div>
+                            </a><a href="services/custom-software.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">Custom Software</div>
+                                </div>
+                            </a><a href="services/erp.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">ERP</div>
+                                </div>
+                            </a><a href="services/crm.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">CRM</div>
+                                </div>
+                            </a><a href="services/mobile-apps.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">Mobile Apps</div>
+                                </div>
+                            </a><a href="services/branding.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">Branding</div>
+                                </div>
+                            </a><a href="services/web-design.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">Web Design</div>
+                                </div>
+                            </a><a href="services/digital-marketing.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">Digital Marketing</div>
+                                </div>
+                            </a><a href="services/it-recruitment.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">IT Recruitment</div>
+                                </div>
+                            </a><a href="services/it-training.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">IT Training</div>
+                                </div>
+                            </a><a href="services/placement-training.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">Placement</div>
+                                </div>
+                            </a><a href="services/global-investment.html" class="mega-menu__item">
+                                <div>
+                                    <div class="mega-menu__item-title">Global Investment</div>
+                                </div>
+                            </a></div>
+                    </div>
+                </div><a href="how-we-work.html" class="header__nav-link header__nav-link--active">How We Work</a><a
+                    href="why-choose-us.html" class="header__nav-link">Why Us</a><a href="insights.html"
+                    class="header__nav-link">Insights</a><a href="careers.html" class="header__nav-link">Careers</a><a
+                    href="contact.html" class="header__nav-link">Contact</a>
+            </nav>
+            <div style="display:flex;align-items:center;gap:8px;"><button class="theme-toggle" id="themeToggle"
+                    aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z" />
+                    </svg></button><a href="login.html" class="btn btn--outline header__cta-desktop">Employee
+                    Login</a><button class="header__mobile-toggle" id="mobileToggle" aria-label="Open menu"><svg
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 12h18M3 6h18M3 18h18" />
+                    </svg></button></div>
+        </div>
+    </header>
+    <div class="mobile-menu" id="mobileMenu"><a href="index.html" class="mobile-menu__link">Home</a><a href="about.html"
+            class="mobile-menu__link">About</a><a href="how-we-work.html" class="mobile-menu__link">How We Work</a><a
+            href="why-choose-us.html" class="mobile-menu__link">Why Choose Us</a><a href="insights.html"
+            class="mobile-menu__link">Insights</a><a href="careers.html" class="mobile-menu__link">Careers</a><a
+            href="contact.html" class="mobile-menu__link">Contact</a></div>
+
+    <!-- Hero -->
+    <section class="page-hero bg-cinematic bg-cinematic--work">
+        <div class="container">
+            <div class="section__label reveal">Our Process</div>
+            <h1 class="page-hero__title reveal">How We Work</h1>
+            <p class="page-hero__subtitle reveal reveal--delay-1">A proven, transparent, 6-step methodology that
+                transforms your vision into reality — on time, on budget, and beyond expectations.</p>
+        </div>
+    </section>
+
+    <!-- Our Working Principles -->
+    <section class="section">
+        <div class="container">
+            <div class="section__header reveal">
+                <div class="section__label">Our Philosophy</div>
+                <h2 class="section__title">Built on Trust, Powered by Process</h2>
+                <p class="section__subtitle">We believe great partnerships are built on transparency, collaboration, and
+                    accountability. Every engagement at FortuMars follows a client-first approach.</p>
+            </div>
+
+            <div class="principle-grid">
+                <div class="principle-card hover-lift-3d reveal">
+                    <div class="principle-card__icon">🤝</div>
+                    <h3 class="principle-card__title">Client-First Partnership</h3>
+                    <p class="principle-card__desc">We don't work for you — we work with you. Your goals, challenges,
+                        and vision drive every decision we make.</p>
+                </div>
+                <div class="principle-card hover-lift-3d reveal reveal--delay-1">
+                    <div class="principle-card__icon">🔍</div>
+                    <h3 class="principle-card__title">Full Transparency</h3>
+                    <p class="principle-card__desc">Real-time dashboards, weekly reports, and open communication
+                        channels. No surprises, no hidden costs, ever.</p>
+                </div>
+                <div class="principle-card hover-lift-3d reveal reveal--delay-2">
+                    <div class="principle-card__icon">🚀</div>
+                    <h3 class="principle-card__title">Agile & Iterative</h3>
+                    <p class="principle-card__desc">We deliver in sprints so you see progress early and often. Feedback
+                        is woven into every stage of delivery.</p>
+                </div>
+                <div class="principle-card hover-lift-3d reveal">
+                    <div class="principle-card__icon">🎯</div>
+                    <h3 class="principle-card__title">Outcome-Focused</h3>
+                    <p class="principle-card__desc">We measure success by business impact — not just lines of code.
+                        Every deliverable is tied to a measurable KPI.</p>
+                </div>
+                <div class="principle-card hover-lift-3d reveal reveal--delay-1">
+                    <div class="principle-card__icon">🔒</div>
+                    <h3 class="principle-card__title">Security & Compliance</h3>
+                    <p class="principle-card__desc">Enterprise-grade data protection, NDA-protected workflows, and
+                        industry compliance from day one.</p>
+                </div>
+                <div class="principle-card hover-lift-3d reveal reveal--delay-2">
+                    <div class="principle-card__icon">♻️</div>
+                    <h3 class="principle-card__title">Continuous Improvement</h3>
+                    <p class="principle-card__desc">Post-launch monitoring, performance audits, and proactive
+                        optimization keep your solution ahead of the curve.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6-Step Process Timeline -->
+    <section class="section section--alt">
+        <div class="container">
+            <div class="section__header reveal">
+                <div class="section__label">Step-by-Step</div>
+                <h2 class="section__title">Our 6-Step Process</h2>
+                <p class="section__subtitle">From the first conversation to long-term support — here's exactly how we
+                    work with our clients.</p>
+            </div>
+
+            <div class="process-timeline">
+
+                <!-- Step 1 -->
+                <div class="process-step reveal">
+                    <div class="process-step__number">01</div>
+                    <div class="process-step__content">
+                        <div class="process-step__subtitle">Week 1</div>
+                        <h3 class="process-step__title">Discovery & Consultation</h3>
+                        <p class="process-step__desc">Every great project starts with listening. We begin with an
+                            in-depth consultation to understand your business, goals, target audience, and pain points.
+                            Our team conducts stakeholder interviews, competitive research, and technical assessments to
+                            map out the full project landscape.</p>
+                        <div class="process-step__deliverables">
+                            <span class="process-step__tag">📋 Requirements Document</span>
+                            <span class="process-step__tag">🔍 Competitive Analysis</span>
+                            <span class="process-step__tag">🎯 Project Brief</span>
+                            <span class="process-step__tag">📊 Feasibility Report</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="process-step reveal reveal--delay-1">
+                    <div class="process-step__number">02</div>
+                    <div class="process-step__content">
+                        <div class="process-step__subtitle">Week 2–3</div>
+                        <h3 class="process-step__title">Strategy & Architecture</h3>
+                        <p class="process-step__desc">With a clear understanding of your needs, our architects and
+                            strategists design a comprehensive solution blueprint. This includes system architecture,
+                            technology stack selection, wireframes, user journeys, and a detailed project roadmap with
+                            milestones and timelines.</p>
+                        <div class="process-step__deliverables">
+                            <span class="process-step__tag">🏗️ System Architecture</span>
+                            <span class="process-step__tag">📐 Wireframes & Prototypes</span>
+                            <span class="process-step__tag">🗓️ Project Roadmap</span>
+                            <span class="process-step__tag">💰 Transparent Proposal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-step reveal">
+                    <div class="process-step__number">03</div>
+                    <div class="process-step__content">
+                        <div class="process-step__subtitle">Week 3–4</div>
+                        <h3 class="process-step__title">Design & Prototyping</h3>
+                        <p class="process-step__desc">Our design team translates the strategy into stunning, intuitive
+                            UI/UX designs. We present interactive prototypes that you can click through, test, and
+                            provide feedback on — before a single line of code is written. This ensures alignment on
+                            look, feel, and flow.</p>
+                        <div class="process-step__deliverables">
+                            <span class="process-step__tag">🎨 High-Fidelity Designs</span>
+                            <span class="process-step__tag">🖱️ Interactive Prototype</span>
+                            <span class="process-step__tag">📱 Mobile-First Mockups</span>
+                            <span class="process-step__tag">📖 Style Guide</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="process-step reveal reveal--delay-1">
+                    <div class="process-step__number">04</div>
+                    <div class="process-step__content">
+                        <div class="process-step__subtitle">Week 5–12+</div>
+                        <h3 class="process-step__title">Agile Development</h3>
+                        <p class="process-step__desc">Development begins in 2-week sprints using agile methodology. You
+                            receive regular demos, have access to a staging environment, and participate in sprint
+                            reviews. Our CI/CD pipelines ensure quality code is continuously integrated and tested —
+                            catching issues early, not late.</p>
+                        <div class="process-step__deliverables">
+                            <span class="process-step__tag">💻 Working Software (Every Sprint)</span>
+                            <span class="process-step__tag">🔄 CI/CD Pipelines</span>
+                            <span class="process-step__tag">📊 Sprint Reports</span>
+                            <span class="process-step__tag">🐛 Bug Tracking Dashboard</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="process-step reveal">
+                    <div class="process-step__number">05</div>
+                    <div class="process-step__content">
+                        <div class="process-step__subtitle">Week 13–14</div>
+                        <h3 class="process-step__title">Testing & Quality Assurance</h3>
+                        <p class="process-step__desc">Before launch, every deliverable goes through rigorous quality
+                            assurance — functional testing, performance testing, security audits, cross-browser/device
+                            compatibility checks, and user acceptance testing (UAT). We don't ship until it's
+                            bulletproof.</p>
+                        <div class="process-step__deliverables">
+                            <span class="process-step__tag">✅ Functional Testing</span>
+                            <span class="process-step__tag">⚡ Performance Testing</span>
+                            <span class="process-step__tag">🔒 Security Audit</span>
+                            <span class="process-step__tag">🧪 UAT Signoff</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="process-step reveal reveal--delay-1">
+                    <div class="process-step__number">06</div>
+                    <div class="process-step__content">
+                        <div class="process-step__subtitle">Launch + Ongoing</div>
+                        <h3 class="process-step__title">Deployment & Continuous Support</h3>
+                        <p class="process-step__desc">We handle production deployment, DNS configuration, CDN setup, and
+                            monitoring. Post-launch, we provide ongoing maintenance, performance optimization, feature
+                            enhancements, and 24/7 support. Your success is our long-term commitment.</p>
+                        <div class="process-step__deliverables">
+                            <span class="process-step__tag">🚀 Production Deployment</span>
+                            <span class="process-step__tag">📈 Analytics Setup</span>
+                            <span class="process-step__tag">🛡️ 24/7 Monitoring</span>
+                            <span class="process-step__tag">🔧 Ongoing Maintenance</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Engagement Models -->
+    <section class="section">
+        <div class="container">
+            <div class="section__header reveal">
+                <div class="section__label">Flexible Models</div>
+                <h2 class="section__title">Choose Your Engagement Model</h2>
+                <p class="section__subtitle">We adapt to your needs — not the other way around. Choose the model that
+                    fits your project scope and budget.</p>
+            </div>
+
+            <div class="engagement-grid">
+                <div class="engagement-card card--image hover-lift-3d reveal">
+                    <img src="https://picsum.photos/id/1015/400/300" class="card__bg-img">
+                    <div class="engagement-card__icon">📋</div>
+                    <h3 class="engagement-card__title">Fixed Price</h3>
+                    <p class="engagement-card__desc" style="color:white!important;">Best for well-defined projects with
+                        clear requirements and a fixed
+                        timeline.</p>
+                    <ul class="engagement-card__features" style="border-color:rgba(255,255,255,0.2);">
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Detailed scope
+                            documentation</li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Fixed budget — no
+                            surprises</li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Milestone-based payments
+                        </li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Defined delivery timeline
+                        </li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Change request process
+                        </li>
+                    </ul>
+                </div>
+                <div class="engagement-card card--image hover-lift-3d reveal reveal--delay-1">
+                    <img src="https://picsum.photos/id/1025/400/300" class="card__bg-img">
+                    <div class="engagement-card__icon">⏱️</div>
+                    <h3 class="engagement-card__title">Time & Material</h3>
+                    <p class="engagement-card__desc" style="color:white!important;">Ideal for evolving projects where
+                        requirements may change as you
+                        learn more.</p>
+                    <ul class="engagement-card__features" style="border-color:rgba(255,255,255,0.2);">
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Pay only for hours worked
+                        </li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Flexible scope adjustments
+                        </li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Monthly billing cycles
+                        </li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Real-time progress
+                            tracking</li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Scale team up or down</li>
+                    </ul>
+                </div>
+                <div class="engagement-card card--image hover-lift-3d reveal reveal--delay-2">
+                    <img src="https://picsum.photos/id/600/400/300" class="card__bg-img">
+                    <div class="engagement-card__icon">👥</div>
+                    <h3 class="engagement-card__title">Dedicated Team</h3>
+                    <p class="engagement-card__desc" style="color:white!important;">Perfect for long-term partnerships
+                        requiring a full team embedded
+                        in your workflow.</p>
+                    <ul class="engagement-card__features" style="border-color:rgba(255,255,255,0.2);">
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Handpicked specialists
+                        </li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Full-time team dedication
+                        </li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Direct team management
+                        </li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Seamless integration with
+                            your tools</li>
+                        <li style="color:white!important;border-color:rgba(255,255,255,0.2);">Monthly retainer billing
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Tech Stack -->
+    <section class="section section--alt">
+        <div class="container">
+            <div class="section__header reveal">
+                <div class="section__label">Our Toolkit</div>
+                <h2 class="section__title">Technologies We Work With</h2>
+                <p class="section__subtitle">We use industry-leading tools and platforms to deliver robust, scalable,
+                    and future-proof solutions.</p>
+            </div>
+
+            <div class="tech-stack reveal">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">Next.js</span>
+                <span class="tech-pill">Angular</span>
+                <span class="tech-pill">Vue.js</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">Java</span>
+                <span class="tech-pill">.NET</span>
+                <span class="tech-pill">Flutter</span>
+                <span class="tech-pill">React Native</span>
+                <span class="tech-pill">Swift</span>
+                <span class="tech-pill">Kotlin</span>
+                <span class="tech-pill">TensorFlow</span>
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">AWS</span>
+                <span class="tech-pill">Azure</span>
+                <span class="tech-pill">Google Cloud</span>
+                <span class="tech-pill">Docker</span>
+                <span class="tech-pill">Kubernetes</span>
+                <span class="tech-pill">MongoDB</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">Firebase</span>
+                <span class="tech-pill">Figma</span>
+                <span class="tech-pill">Adobe XD</span>
+                <span class="tech-pill">Jira</span>
+                <span class="tech-pill">GitHub</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <div class="section__header reveal">
+                <div class="section__label">FAQ</div>
+                <h2 class="section__title">Frequently Asked Questions</h2>
+            </div>
+
+            <div style="max-width:800px;margin:0 auto;">
+                <div class="card reveal" style="margin-bottom:var(--space-sm);cursor:pointer;"
+                    onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+                    <h3 class="card__title" style="display:flex;justify-content:space-between;align-items:center;">How
+                        long does a typical project take? <span style="color:var(--accent);font-size:1.2rem;">+</span>
+                    </h3>
+                    <div class="faq-answer" style="display:none;margin-top:var(--space-sm);">
+                        <p class="card__desc" style="margin-bottom:0;">Timelines vary by scope: landing pages take 2–4
+                            weeks, web applications 8–16 weeks, and enterprise platforms 4–12 months. We'll provide a
+                            detailed timeline during the Strategy & Architecture phase.</p>
+                    </div>
+                </div>
+                <div class="card reveal reveal--delay-1" style="margin-bottom:var(--space-sm);cursor:pointer;"
+                    onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+                    <h3 class="card__title" style="display:flex;justify-content:space-between;align-items:center;">How
+                        do you handle changes mid-project? <span style="color:var(--accent);font-size:1.2rem;">+</span>
+                    </h3>
+                    <div class="faq-answer" style="display:none;margin-top:var(--space-sm);">
+                        <p class="card__desc" style="margin-bottom:0;">We follow agile methodology, so changes are a
+                            natural part of our process. We assess the impact of each change request on timeline and
+                            budget, then add it to the sprint backlog with your approval.</p>
+                    </div>
+                </div>
+                <div class="card reveal" style="margin-bottom:var(--space-sm);cursor:pointer;"
+                    onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+                    <h3 class="card__title" style="display:flex;justify-content:space-between;align-items:center;">What
+                        communication tools do you use? <span style="color:var(--accent);font-size:1.2rem;">+</span>
+                    </h3>
+                    <div class="faq-answer" style="display:none;margin-top:var(--space-sm);">
+                        <p class="card__desc" style="margin-bottom:0;">We use Slack, Microsoft Teams, or your preferred
+                            platform for daily communication. Project tracking is done via Jira or Trello, and we
+                            schedule weekly video calls for sprint reviews and demos.</p>
+                    </div>
+                </div>
+                <div class="card reveal reveal--delay-1" style="margin-bottom:var(--space-sm);cursor:pointer;"
+                    onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+                    <h3 class="card__title" style="display:flex;justify-content:space-between;align-items:center;">Do
+                        you provide post-launch support? <span style="color:var(--accent);font-size:1.2rem;">+</span>
+                    </h3>
+                    <div class="faq-answer" style="display:none;margin-top:var(--space-sm);">
+                        <p class="card__desc" style="margin-bottom:0;">Absolutely. We offer multiple support tiers —
+                            from basic maintenance (bug fixes, security updates) to full-service plans (feature
+                            development, 24/7 monitoring, performance optimization). Support starts from launch day.</p>
+                    </div>
+                </div>
+                <div class="card reveal" style="margin-bottom:var(--space-sm);cursor:pointer;"
+                    onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+                    <h3 class="card__title" style="display:flex;justify-content:space-between;align-items:center;">Can
+                        you work with our existing team? <span style="color:var(--accent);font-size:1.2rem;">+</span>
+                    </h3>
+                    <div class="faq-answer" style="display:none;margin-top:var(--space-sm);">
+                        <p class="card__desc" style="margin-bottom:0;">Yes! Our Dedicated Team model is designed exactly
+                            for this. Our engineers integrate directly into your workflows, attend your standups, use
+                            your tools, and work as an extension of your in-house team.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-strip bg-cinematic">
+        <div class="container reveal">
+            <h2 class="cta-strip__title">Ready to Start Your Project?</h2>
+            <p class="cta-strip__text">Let's discuss your requirements and find the perfect engagement model for your
+                business.</p>
+            <div style="display:flex;gap:var(--space-sm);justify-content:center;flex-wrap:wrap;">
+                <a href="contact.html" class="btn btn--primary btn--large">Schedule a Consultation</a>
+                <a href="why-choose-us.html" class="btn btn--outline btn--large"
+                    style="border-color:rgba(255,255,255,0.4);color:#fff;">Why Choose Us →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <div class="footer__logo"><img src="assets/logo.svg.png" alt="" width="28" height="28">
+                        FortuMars</div>
+                    <p class="footer__brand-desc">AI Technologies & Business Solutions.</p>
+                </div>
+                <div>
+                    <div class="footer__heading">Company</div><a href="index.html" class="footer__link">Home</a><a
+                        href="about.html" class="footer__link">About</a><a href="how-we-work.html"
+                        class="footer__link">How We Work</a><a href="careers.html" class="footer__link">Careers</a><a
+                        href="contact.html" class="footer__link">Contact</a>
+                </div>
+                <div>
+                    <div class="footer__heading">Services</div><a href="services/ai-research.html"
+                        class="footer__link">AI Research</a><a href="services/custom-software.html"
+                        class="footer__link">Custom Software</a><a href="services/erp.html"
+                        class="footer__link">ERP</a><a href="services/crm.html" class="footer__link">CRM</a>
+                </div>
+                <div>
+                    <div class="footer__heading">Contact</div><a href="mailto:info@fortumars.com"
+                        class="footer__link">info@fortumars.com</a><a href="tel:+917806966379" class="footer__link">+91
+                        780 696 6379</a>
+                </div>
+            </div>
+            <div class="footer__bottom"><span>© 2025–2026 FortuMars AI Technologies. All Rights Reserved.</span></div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

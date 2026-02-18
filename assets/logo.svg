@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a73e8"/>
+      <stop offset="100%" stop-color="#4285f4"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagon base -->
+  <polygon points="60,10 110,35 110,85 60,110 10,85 10,35" fill="url(#g1)" stroke="url(#g2)" stroke-width="3"/>
+  <!-- Star / inner mark -->
+  <polygon points="60,25 70,50 95,50 75,65 82,90 60,75 38,90 45,65 25,50 50,50" fill="url(#g2)" opacity="0.9"/>
+  <!-- Center dot -->
+  <circle cx="60" cy="58" r="6" fill="#ffffff" opacity="0.95"/>
+</svg>
